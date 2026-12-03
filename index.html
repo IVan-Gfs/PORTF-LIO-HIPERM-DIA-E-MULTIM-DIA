@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio da disciplina de Hipermídia e Multimídia do IFSP - Ivan Gessinger">
+    <title>Hipermídia e Multimídia | Ivan Gessinger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Navegação principal">
+        <a href="#disciplina">Disciplina</a>
+        <a href="#atividades">Atividades</a>
+        <a href="#autor">Autor</a>
+    </nav>
+
+    <header class="hero">
+        <p class="hero-meta">IFSP · Sistemas para Internet · Ivan Gessinger</p>
+        <h1>Hipermídia<br>e Multimídia</h1>
+        <p class="hero-sub">Portfólio da Disciplina de Hipermídia e Multimídia no Instituto Federal de São Paulo</p>
+
+        <!-- Linha do tempo: cada "clipe" leva para a atividade -->
+        <div class="timeline" aria-label="Linha do tempo das atividades">
+            <div class="playhead" aria-hidden="true"></div>
+            <a class="track t-web"   href="#atv-1"><span>1</span> Portfólio web</a>
+            <a class="track t-audio" href="#atv-2"><span>2</span> Áudio</a>
+            <a class="track t-ia"    href="#atv-3"><span>3</span> Vídeo com IA</a>
+            <a class="track t-video" href="#atv-4"><span>4</span> Vídeo comercial</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="disciplina" class="block">
+            <h2>Sobre a disciplina</h2>
+            <div class="two-col">
+                <div>
+                    <p>Hipermídia e Multimídia estuda como combinar texto, imagem, áudio, vídeo e animação em um produto digital, e como ligar esses conteúdos por meio de links e navegação.</p>
+                    <p>Na prática, a disciplina une técnica e comunicação: captar e editar mídias, escolher formatos adequados para a web e contar uma história clara para o público.</p>
+                </div>
+                <div>
+                    <h3>Tópicos abordados</h3>
+                    <ul class="topics">
+                        <li>Conceitos de multimídia, hipertexto e hipermídia</li>
+                        <li>Mídias digitais: texto, imagem, áudio, vídeo e animação</li>
+                        <li>Formatos, codecs e compressão para a web</li>
+                        <li>Gravação e edição de áudio</li>
+                        <li>Roteiro, captação e edição de vídeo</li>
+                        <li>Uso de inteligência artificial na criação de mídias</li>
+                        <li>Incorporação de mídia em páginas HTML</li>
+                        <li>Acessibilidade e usabilidade em conteúdo multimídia</li>
+                        <li>Portfólio profissional e identidade visual</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="atividades" class="block">
+            <h2>Atividades realizadas</h2>
+
+            <!-- 1 - PORTFÓLIO -->
+            <article id="atv-1" class="activity">
+                <div class="activity-text">
+                    <h3><span class="num">1</span> Portfólio profissional</h3>
+                    <p>Site pessoal com experiência, tecnologias e projetos, publicado no GitHub Pages. Reúne texto, imagens e links em uma navegação por seções.</p>
+                    <a class="btn" href="https://ivan-gfs.github.io/Portifolio" target="_blank" rel="noopener">Abrir o portfólio</a>
+                </div>
+                <a class="preview" href="https://ivan-gfs.github.io/Portifolio" target="_blank" rel="noopener" aria-label="Abrir o portfólio em nova aba">
+                    <!-- Opcional: troque por um print do portfólio em imgs/portfolio.png -->
+                    <img src="./imgs/Portfolio.png" alt="Foto de perfil usada no portfólio">
+                </a>
+            </article>
+
+            <!-- 2 - ÁUDIO -->
+            <article id="atv-2" class="activity">
+                <div class="activity-text">
+                    <h3><span class="num">2</span> Gravação e edição de áudio</h3>
+                    <p>Gravação de voz e edição do áudio final. Dê o play e acompanhe a forma de onda.</p>
+                </div>
+                <div class="audio-player">
+                    <div class="wave" id="wave" aria-hidden="true"></div>
+                    <!-- Troque audio.mp3 pelo nome do seu arquivo (mp3 é o formato mais compatível) -->
+                    <audio id="audio" controls preload="metadata" src="./imgs/audio.aac">
+                        Seu navegador não suporta o elemento de áudio.
+                    </audio>
+                </div>
+            </article>
+
+            <!-- 3 - VÍDEO IA -->
+            <article id="atv-3" class="activity">
+                <div class="activity-text">
+                    <h3><span class="num">3</span> Vídeo institucional com IA</h3>
+                    <p>Propaganda do curso de Engenharia da Computação, criada com ferramentas de inteligência artificial.</p>
+                </div>
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/n6aXyZDu9Tc" title="Vídeo institucional do curso de Engenharia da Computação feito com IA" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </article>
+
+            <!-- 4 - VÍDEO COMERCIAL -->
+            <article id="atv-4" class="activity">
+                <div class="activity-text">
+                    <h3><span class="num">4</span> Vídeo comercial: Panorama Litterarium</h3>
+                    <p>Vídeo de divulgação do sistema de concursos literários desenvolvido como TCC no IFSP, com gravação e edição.</p>
+                </div>
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/hbTGkh0FDyE" title="Vídeo comercial do Panorama Litterarium" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </article>
+        </section>
+
+        <section id="autor" class="block author">
+            <img class="photo" src="./imgs/Perfil.jpeg" alt="Foto de Ivan Gessinger">
+            <div>
+                <h2>Ivan Gessinger</h2>
+                <p>Estudante de Sistemas para Internet no IFSP e desenvolvedor full-stack.</p>
+                <p class="links">
+                    <a href="https://ivan-gfs.github.io/Portifolio" target="_blank" rel="noopener">Portfólio</a>
+                    <a href="https://github.com/IVan-Gfs" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ivan-gessinger-9878a71a8/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="mailto:ivangfs2004@gmail.com">E-mail</a>
+                </p>
+                <a href="https://bri.ifsp.edu.br/" target="_blank" rel="noopener" aria-label="Abrir o site do Instituto Federal de São Paulo em nova aba">
+                    <img class="ifsp" src="./imgs/ifsp.jpeg" alt="Logotipo do Instituto Federal de São Paulo">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Disciplina de Hipermídia e Multimídia · IFSP</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
